@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd",
+  "phase": "dev",
+  "bundle_sha256": "8198ba1bdf59196bbc789e08587bd25bda5c3c4643654b4e3381b72a25590ccb",
+  "dataset_sha256": null,
+  "harness_version": "harness@06d61b246b60c2593d02565217656086327545dd0d4e790c00266c9083fbc9e8 node v26.13.1",
+  "scorer_version": "scorer@77b3f462b049cf80094ed1c631dd78e396afedc5ea538d9ac7d147968633567d program@49e164c1bcda970b1d451c8e371f5fe6c2f1b7dd483219cc1745c0493c9784e3",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "0fba5acd640c0a23727be58d30dcc52dbec8a310dc0d6fb0bda905afdd6f1315",
+      "size": 83582
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "ffc92fbb52fbbdccb9fb76ca17af83c3539d8011c6edaf8ef4dd26d88bce8d0a",
+      "size": 18943280
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "b2278b84f2b5ad3893a7c448278da3e2df4572b5fd859e1da8f07418955be095",
+      "size": 28849
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "a9dfb9885476c3e78cbe6c59f840537ae301fdac79664b0b76e660615df0f4ae",
+      "size": 22630
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "c6cde50ec6b5b97e27cb2283bb8042d4b2da3514abf0d89a0f54d966924044e4",
+      "size": 22630
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "5b598f335de77f58868c129fa2010dcbefd4833656185638c8c1acae15fa573f",
+      "size": 3509876
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "fdb955e3d9cb9581d421f567700c65739e4f4b42afbf20f80b7a747b8cea09e0",
+      "size": 85
+    }
+  ]
+}
